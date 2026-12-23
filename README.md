@@ -1,4 +1,4 @@
-# Vendor Performance Analysis
+# Performance Analysis
 
 Exploratory data analysis and a Power BI dashboard on vendor sales, inventory and profitability in retail and wholesale.
 
